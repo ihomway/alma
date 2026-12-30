@@ -7005,6 +7005,7 @@
             "customModel": "Custom model…",
             "moreModels": "More in Codex…",
             "moreModelsAgent": "More in {{name}}…",
+            "piScopedModel": "Pi found no matching model. Close the selector with Esc and check /scoped-models in this session.",
             "effortSwitched": "Thinking effort set to {{level}}"
         },
         "todo": {
